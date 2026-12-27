@@ -1,5 +1,7 @@
 # Production Scheduling Optimization
 
+![Production scheduling: the total penalty goes from 250 to 207 after the search](docs/cover.png)
+
 **Schedules jobs on a single machine so that none of them finishes too early or too late — a genetic algorithm searches the job order, and a linear program times each order exactly.**
 
 [![CI](https://github.com/aradyaacovi/production-scheduling-optimization/actions/workflows/ci.yml/badge.svg)](https://github.com/aradyaacovi/production-scheduling-optimization/actions/workflows/ci.yml)
@@ -11,6 +13,8 @@
 A university project in Industrial Engineering (B.Sc. Industrial Engineering & Management), done in a team of two for a course on production planning. The program reads a problem instance from Excel, searches for a good schedule, and writes the schedule back to Excel with a Gantt row.
 
 The code was written with AI tools (Cursor and Claude), working from our problem definition and requirements. [How this was built](#how-this-was-built-and-my-part) explains who did what.
+
+**Try it:** watch the search run on this example in [my portfolio](https://aradyaacovi.github.io/#p-schedule).
 
 ---
 
